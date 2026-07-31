@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Marco de Ventas — Braysis — Ana Fit VIP</title>
+<script>try{var t=localStorage.getItem('af-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root,[data-theme="night"]{
+  --bg:#08040e;
+  --glass:rgba(255,255,255,.032);
+  --glass-hv:rgba(255,255,255,.06);
+  --glass-bdr:rgba(255,255,255,.07);
+  --accent:#f06ab4;
+  --accent-dim:rgba(240,100,170,.1);
+  --accent-glow:rgba(240,100,170,.18);
+  --gold:#c9a96e;
+  --gold-dim:rgba(201,169,110,.08);
+  --gold-bdr:rgba(201,169,110,.22);
+  --green:#6ec9a4;
+  --green-dim:rgba(110,201,164,.08);
+  --green-bdr:rgba(110,201,164,.22);
+  --red:#e05a7a;
+  --red-dim:rgba(224,90,122,.08);
+  --red-bdr:rgba(224,90,122,.2);
+  --text:#f5e8f0;
+  --text-2:#b890a8;
+  --text-3:#5a3a50;
+  --divider:rgba(255,255,255,.06);
+  --r:14px;
+}
+[data-theme="day"]{
+  --bg:#fdf4f8;
+  --glass:rgba(255,255,255,.82);
+  --glass-hv:rgba(255,255,255,.97);
+  --glass-bdr:rgba(194,24,91,.1);
+  --accent:#c2185b;
+  --accent-dim:rgba(194,24,91,.06);
+  --accent-glow:rgba(194,24,91,.1);
+  --gold:#8d6e3a;
+  --gold-dim:rgba(141,110,58,.06);
+  --gold-bdr:rgba(141,110,58,.2);
+  --green:#2e7d5e;
+  --green-dim:rgba(46,125,94,.06);
+  --green-bdr:rgba(46,125,94,.18);
+  --red:#c2185b;
+  --red-dim:rgba(194,24,91,.05);
+  --red-bdr:rgba(194,24,91,.15);
+  --text:#1f0a14;
+  --text-2:#7a4060;
+  --text-3:#d4b0c4;
+  --divider:rgba(0,0,0,.07);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{font-size:16px;scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Inter','Segoe UI',system-ui,sans-serif;font-size:.9375rem;line-height:1.75;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s;overflow-x:hidden;}
+
+.orb{position:fixed;border-radius:50%;filter:blur(110px);pointer-events:none;z-index:0;}
+.orb-1{width:550px;height:550px;background:rgba(240,100,170,.1);top:-15%;left:-10%;animation:d1 26s ease-in-out infinite;}
+.orb-2{width:280px;height:280px;background:rgba(201,169,110,.07);bottom:10%;right:-6%;animation:d2 21s ease-in-out infinite;}
+[data-theme="day"] .orb-1{background:rgba(240,100,170,.05);}
+[data-theme="day"] .orb-2{background:rgba(201,169,110,.04);}
+@keyframes d1{0%,100%{transform:translate(0,0);}50%{transform:translate(40px,-30px);}}
+@keyframes d2{0%,100%{transform:translate(0,0);}50%{transform:translate(-30px,-35px);}}
+
+.wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 2rem 8rem;}
+
+.theme-toggle{position:fixed;top:1.25rem;right:1.25rem;z-index:999;display:flex;align-items:center;gap:.5rem;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--glass-bdr);border-radius:50px;padding:.375rem .875rem .375rem .625rem;cursor:pointer;transition:border-color .2s;}
+.theme-toggle:hover{border-color:var(--accent);}
+.toggle-track{width:28px;height:16px;background:var(--text-3);border-radius:50px;position:relative;transition:background .25s;flex-shrink:0;}
+[data-theme="day"] .toggle-track{background:var(--accent);}
+.toggle-thumb{position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:var(--accent);transition:transform .25s,background .25s;}
+[data-theme="day"] .toggle-thumb{transform:translateX(12px);background:#fff;}
+.toggle-lbl{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);font-family:'SF Mono',monospace;}
+
+.back{display:inline-flex;align-items:center;gap:.375rem;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);padding:2rem 0 0;transition:color .15s;text-decoration:none;font-family:'SF Mono',monospace;}
+.back:hover{color:var(--accent);}
+
+.hero{padding:3rem 0 3.5rem;border-bottom:1px solid var(--divider);}
+.hero-eyebrow{font-size:.625rem;letter-spacing:.26em;text-transform:uppercase;color:var(--accent);margin-bottom:1.25rem;font-family:'SF Mono',monospace;}
+.hero-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.25rem,7vw,4rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:.875rem;}
+[data-theme="night"] .hero-title{background:linear-gradient(120deg,#f5e8f2 0%,#f06ab4 28%,#f5e8f2 50%,#c9a96e 72%,#f5e8f2 100%);background-size:220% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmer 7s .5s linear infinite;}
+[data-theme="day"] .hero-title{color:var(--text);}
+.hero-title em{font-style:italic;font-weight:400;}
+@keyframes shimmer{to{background-position:220% center;}}
+.hero-sub{font-size:.9rem;color:var(--text-2);font-weight:300;line-height:1.8;max-width:56ch;}
+.hero-meta{display:flex;gap:1.5rem;margin-top:1.5rem;flex-wrap:wrap;}
+.meta-pill{display:flex;align-items:center;gap:.4rem;font-size:.725rem;color:var(--text-3);}
+.meta-dot{width:5px;height:5px;border-radius:50%;background:var(--accent);flex-shrink:0;}
+
+.toc{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--glass-bdr);border-radius:var(--r);padding:1.375rem 1.75rem;margin:2.5rem 0;}
+.toc-title{font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-family:'SF Mono',monospace;margin-bottom:.875rem;}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.3rem;}
+.toc-list a{color:var(--text-2);font-size:.8125rem;transition:color .15s;display:flex;align-items:center;gap:.625rem;text-decoration:none;padding:.125rem 0;}
+.toc-list a:hover{color:var(--accent);}
+.toc-num{font-family:'SF Mono',monospace;font-size:.6rem;color:var(--text-3);width:1.5rem;flex-shrink:0;}
+
+.phase{padding:3rem 0;border-bottom:1px solid var(--divider);}
+.phase:last-of-type{border-bottom:none;}
+.phase-header{display:flex;align-items:flex-start;gap:1.25rem;margin-bottom:2rem;}
+.phase-num{font-family:'Playfair Display',Georgia,serif;font-size:3rem;line-height:1;color:var(--accent);opacity:.18;flex-shrink:0;margin-top:-.25rem;letter-spacing:-.04em;}
+[data-theme="day"] .phase-num{opacity:.12;}
+.phase-eyebrow{font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-family:'SF Mono',monospace;margin-bottom:.4rem;}
+.phase-title{font-family:'Playfair Display',Georgia,serif;font-size:1.625rem;line-height:1.15;letter-spacing:-.01em;margin-bottom:.25rem;}
+.phase-timing{display:inline-flex;align-items:center;gap:.375rem;font-size:.7rem;color:var(--text-3);background:var(--glass);border:1px solid var(--glass-bdr);border-radius:50px;padding:.2rem .7rem;font-family:'SF Mono',monospace;}
+.phase-desc{font-size:.875rem;color:var(--text-2);font-weight:300;line-height:1.8;margin-bottom:1.75rem;max-width:58ch;}
+
+.steps{display:flex;flex-direction:column;gap:.875rem;}
+.step{display:flex;gap:1rem;align-items:flex-start;}
+.step-check{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:.2rem;cursor:pointer;transition:background .15s;}
+.step-check.done{background:var(--accent);}
+.step-check.done::after{content:'✓';font-size:.6rem;color:#fff;font-weight:700;}
+.step-body{flex:1;}
+.step-label{font-size:.9rem;font-weight:600;color:var(--text);margin-bottom:.15rem;line-height:1.4;}
+.step-desc{font-size:.8125rem;color:var(--text-2);line-height:1.7;font-weight:300;}
+
+.script{background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--glass-bdr);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:1rem 1.25rem;margin:.875rem 0 .875rem 2rem;}
+.script-label{font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-family:'SF Mono',monospace;margin-bottom:.4rem;}
+.script-text{font-size:.8125rem;color:var(--text-2);line-height:1.75;font-style:italic;}
+.script-text strong{color:var(--text);font-style:normal;font-weight:600;}
+
+.callout{border-radius:10px;padding:1rem 1.25rem;margin:1.5rem 0;font-size:.8125rem;color:var(--text-2);display:flex;gap:.75rem;align-items:flex-start;line-height:1.7;}
+.callout.pink{background:rgba(240,100,170,.07);border:1px solid rgba(240,100,170,.18);}
+.callout.gold{background:var(--gold-dim);border:1px solid var(--gold-bdr);}
+.callout.green{background:var(--green-dim);border:1px solid var(--green-bdr);}
+.callout.red{background:var(--red-dim);border:1px solid var(--red-bdr);}
+[data-theme="day"] .callout.pink{background:rgba(194,24,91,.04);border-color:rgba(194,24,91,.13);}
+.callout-icon{font-size:1rem;flex-shrink:0;margin-top:.1rem;}
+
+.checklist{display:flex;flex-direction:column;gap:.5rem;}
+.check-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.8125rem;color:var(--text-2);cursor:pointer;padding:.3rem .5rem;border-radius:7px;transition:background .12s;}
+.check-item:hover{background:var(--glass);}
+.check-box{width:18px;height:18px;border-radius:4px;border:1.5px solid var(--text-3);flex-shrink:0;margin-top:.125rem;display:flex;align-items:center;justify-content:center;transition:all .15s;}
+.check-box.checked{background:var(--accent);border-color:var(--accent);}
+.check-box.checked::after{content:'✓';font-size:.55rem;color:#fff;font-weight:700;}
+.check-item.checked .check-box{background:var(--accent);border-color:var(--accent);}
+.check-item.checked .check-box::after{content:'✓';font-size:.55rem;color:#fff;font-weight:700;}
+.check-item.checked span{color:var(--text-3);text-decoration:line-through;}
+
+.q-list{display:flex;flex-direction:column;gap:.5rem;margin:.875rem 0 .875rem 2rem;}
+.q-item{display:flex;gap:.75rem;font-size:.8125rem;color:var(--text-2);line-height:1.65;}
+.q-item::before{content:'"';color:var(--accent);font-family:'Playfair Display',serif;font-size:1.1rem;flex-shrink:0;margin-top:-.1rem;}
+
+.goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1.5rem 0;}
+.goal-card{background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--glass-bdr);border-radius:10px;padding:1rem 1.125rem;}
+.goal-num{font-family:'SF Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem;}
+.goal-said{font-size:.8125rem;color:var(--text);font-weight:500;line-height:1.5;margin-bottom:.4rem;}
+.goal-maps{font-size:.75rem;color:var(--text-2);line-height:1.6;font-weight:300;}
+.goal-maps strong{color:var(--accent);font-weight:600;}
+@media(max-width:540px){.goal-grid{grid-template-columns:1fr;}}
+
+.divider-line{height:1px;background:var(--divider);margin:0;}
+.progress-bar{position:fixed;top:0;left:0;width:0%;height:3px;background:linear-gradient(90deg,var(--accent),var(--gold));z-index:9999;transition:width .1s;}
+
+@media(max-width:540px){.wrap{padding:0 1.25rem 6rem;}.phase-num{font-size:2rem;}}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+
+<button class="theme-toggle" onclick="toggleTheme()" aria-label="Cambiar tema">
+  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+  <span class="toggle-lbl" id="toggleLabel">Noche</span>
+</button>
+
+<div class="wrap">
+  <a class="back" href="anafit-hub.html">← Volver al Hub</a>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-eyebrow">Ana Fit VIP · Herramienta Interna de Ventas</div>
+    <h1 class="hero-title">Llamada de<br><em>Ventas: Braysis</em></h1>
+    <p class="hero-sub">Un marco de una sola llamada, construido a partir de lo que Braysis ya te dijo que quiere. Tu trabajo en esta llamada no es convencerla de algo nuevo. Es reflejar sus propias metas de vuelta a ella, con tanta claridad que decir que sí se sienta obvio.</p>
+    <div class="hero-meta">
+      <div class="meta-pill"><span class="meta-dot"></span>Una llamada, 30 a 45 minutos</div>
+      <div class="meta-pill"><span class="meta-dot"></span>Zoom o en persona</div>
+      <div class="meta-pill"><span class="meta-dot"></span>Ana Fit VIP, 12 semanas</div>
+    </div>
+  </div>
+
+  <!-- TOC -->
+  <nav class="toc">
+    <div class="toc-title">Secciones</div>
+    <ul class="toc-list">
+      <li><a href="#prep"><span class="toc-num">00</span>Lo Que Braysis Ya Te Dijo</a></li>
+      <li><a href="#open"><span class="toc-num">01</span>Abre y Establece el Marco</a></li>
+      <li><a href="#reality"><span class="toc-num">02</span>Realidad Actual</a></li>
+      <li><a href="#vision"><span class="toc-num">03</span>La Visión y la Brecha</a></li>
+      <li><a href="#program"><span class="toc-num">04</span>Presenta el Programa</a></li>
+      <li><a href="#investment"><span class="toc-num">05</span>Presenta la Inversión</a></li>
+      <li><a href="#objections"><span class="toc-num">06</span>Manejo de Objeciones</a></li>
+      <li><a href="#close"><span class="toc-num">07</span>Cierre y Próximos Pasos</a></li>
+    </ul>
+  </nav>
+
+  <!-- 00 Lo que ella dijo -->
+  <div class="phase" id="prep">
+    <div class="phase-header">
+      <div class="phase-num">00</div>
+      <div>
+        <div class="phase-eyebrow">Antes de la Llamada</div>
+        <h2 class="phase-title">Lo Que Braysis Ya Te Dijo</h2>
+        <div class="phase-timing">⏱ Revisa antes de marcar</div>
+      </div>
+    </div>
+    <p class="phase-desc">Ella ya hizo la mayor parte del trabajo por ti. Te dijo exactamente lo que quiere, en sus propias palabras. Todo en esta llamada debe conectar con una de estas cinco cosas.</p>
+
+    <div class="goal-grid">
+      <div class="goal-card">
+        <div class="goal-num">01</div>
+        <div class="goal-said">Bajar un poco de peso, mantener el músculo, buena definición</div>
+        <div class="goal-maps">Se conecta con: <strong>el pilar de entrenamiento de fuerza</strong> más nutrición de reinicio metabólico. Esta es una meta de recomposición corporal, no una dieta estricta, y esa diferencia le importa a ella.</div>
+      </div>
+      <div class="goal-card">
+        <div class="goal-num">02</div>
+        <div class="goal-said">Más energía durante el día</div>
+        <div class="goal-maps">Se conecta con: <strong>nutrición de reinicio metabólico</strong> más sistemas de estilo de vida (sueño, horarios de comida, seguimiento de hábitos).</div>
+      </div>
+      <div class="goal-card">
+        <div class="goal-num">03</div>
+        <div class="goal-said">Sentirse mejor consigo misma</div>
+        <div class="goal-maps">Se conecta con: <strong>el pilar de mentalidad e identidad</strong>. Este es el verdadero premio, y el que la mayoría de los programas nunca tocan.</div>
+      </div>
+      <div class="goal-card">
+        <div class="goal-num">04</div>
+        <div class="goal-said">Entrar a la policía: pasar la prueba física y poder mantenerse</div>
+        <div class="goal-maps">Se conecta con: <strong>entrenamiento construido para el estándar</strong>, no solo para el día de la prueba. Ella necesita pasar una vez y rendir por años, así que esto se trata de un estado físico duradero, no de un pico de una sola vez.</div>
+      </div>
+      <div class="goal-card">
+        <div class="goal-num">05</div>
+        <div class="goal-said">Mejorar su relación con la comida, sin culpa</div>
+        <div class="goal-maps">Se conecta con: <strong>el pilar de mentalidad más nutrición no restrictiva</strong>. Sin dietas estrictas, sin alimentos prohibidos, sin ciclo de culpa. Esto es el núcleo de cómo funciona Ana Fit, no un extra.</div>
+      </div>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-icon">💡</span>
+      <span>Nota que cuatro de sus cinco metas son emocionales o de identidad, no solo físicas. Bajar de peso es la puerta de entrada. La confianza, la libertad de la culpa y demostrarse a sí misma que puede pasar la prueba de la policía son la verdadera venta.</span>
+    </div>
+  </div>
+
+  <!-- 01 Abrir -->
+  <div class="phase" id="open">
+    <div class="phase-header">
+      <div class="phase-num">01</div>
+      <div>
+        <div class="phase-eyebrow">Minutos 0 a 5</div>
+        <h2 class="phase-title">Abre y Establece el Marco</h2>
+        <div class="phase-timing">⏱ 5 minutos</div>
+      </div>
+    </div>
+    <p class="phase-desc">Cálido, sin prisa, y claro sobre cómo va a funcionar la llamada. Ella nunca debe sentir que le están vendiendo algo. Debe sentir que por fin está hablando con alguien que la entiende.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">Salúdala como si ya la conocieras</div>
+          <div class="step-desc">Menciona algo específico que ya compartió, sobre todo la meta de la policía. Ese solo detalle le dice que la escuchaste.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">Establece el marco de la llamada, y espera un sí antes de continuar</div>
+          <div class="step-desc">Dile claramente cómo funciona la llamada. Quita cualquier presión antes de hacer una sola pregunta.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="script">
+      <div class="script-label">Apertura</div>
+      <div class="script-text">"Hola Braysis, qué bueno por fin hablar contigo. Leí todo lo que compartiste, y honestamente, la meta de entrar a la policía me llamó la atención de inmediato. Así es como quiero llevar esta llamada. Te voy a hacer algunas preguntas para entender exactamente dónde estás, y luego te voy a mostrar exactamente lo que construiría para ti. Si encaja, perfecto. Si no, también te lo voy a decir. ¿Te parece bien?"</div>
+    </div>
+
+    <div class="callout pink">
+      <span class="callout-icon">📌</span>
+      <span>Espera un sí real antes de continuar. No te apresures.</span>
+    </div>
+  </div>
+
+  <!-- 02 Realidad actual -->
+  <div class="phase" id="reality">
+    <div class="phase-header">
+      <div class="phase-num">02</div>
+      <div>
+        <div class="phase-eyebrow">Minutos 5 a 15</div>
+        <h2 class="phase-title">Realidad Actual</h2>
+        <div class="phase-timing">⏱ 10 minutos</div>
+      </div>
+    </div>
+    <p class="phase-desc">Consigue el panorama completo de dónde está ella ahora mismo, en sus propias palabras, antes de decir una sola cosa sobre el programa. Toma notas. Vas a usar sus frases exactas más adelante en la llamada y en su programa.</p>
+
+    <div class="q-list">
+      <div class="q-item">Cuéntame cómo es un día típico para ti ahora mismo, comida, movimiento, energía, todo.</div>
+      <div class="q-item">¿Qué has intentado antes para bajar de peso o ponerte en forma? ¿Qué pasó?</div>
+      <div class="q-item">¿En qué parte del proceso para entrar a la policía estás ahora? ¿Cuál es la prueba exacta que tienes que pasar?</div>
+      <div class="q-item">¿Cómo es tu relación con la comida en el día a día? ¿Dónde aparece la culpa?</div>
+      <div class="q-item">Del 1 al 10, ¿qué tan segura estás ahora mismo de que pasarías la prueba física si fuera mañana?</div>
+    </div>
+
+    <div class="callout pink">
+      <span class="callout-icon">📌</span>
+      <span><strong>Sigue preguntando por qué.</strong> "Quiero bajar de peso" es una meta. "No quiero fallar la prueba y sentir que me decepcioné a mí misma" es la razón real. Llega a la segunda.</span>
+    </div>
+
+    <div class="script">
+      <div class="script-label">Profundizando</div>
+      <div class="script-text">"Mencionaste la culpa con la comida. Cuéntame más de eso. ¿Cómo se ve eso en una semana normal para ti?"</div>
+    </div>
+  </div>
+
+  <!-- 03 Visión y brecha -->
+  <div class="phase" id="vision">
+    <div class="phase-header">
+      <div class="phase-num">03</div>
+      <div>
+        <div class="phase-eyebrow">Minutos 15 a 22</div>
+        <h2 class="phase-title">La Visión y la Brecha</h2>
+        <div class="phase-timing">⏱ 7 minutos</div>
+      </div>
+    </div>
+    <p class="phase-desc">Ahora pinta el futuro con claridad, en sus palabras, conectado a su identidad, no solo a su cuerpo. La distancia entre dónde está y dónde quiere estar es lo que hace que esta decisión se sienta necesaria, no opcional.</p>
+
+    <div class="q-list">
+      <div class="q-item">Si pasaras esa prueba y consiguieras el trabajo, ¿qué significaría eso para ti, no solo físicamente, sino en cómo te ves a ti misma?</div>
+      <div class="q-item">¿Qué te cuesta si nada cambia entre ahora y el día de la prueba?</div>
+      <div class="q-item">¿Cómo se sentiría comer una comida sin la culpa que describiste?</div>
+    </div>
+
+    <div class="script">
+      <div class="script-label">Reflejándolo de vuelta</div>
+      <div class="script-text">"Entonces lo que escucho es que esto no se trata solo del peso o de la prueba en sí. Se trata de demostrarte a ti misma que puedes lograrlo, y por fin encontrar paz con la comida en vez de pelear con ella todos los días. Eso es lo que en realidad construiríamos juntas."</div>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-icon">💡</span>
+      <span>Deja que la brecha se sienta por un momento antes de pasar al programa. No te apresures a consolarla y sacarla de ahí. La tensión entre dónde está y dónde quiere estar está haciendo un trabajo real aquí.</span>
+    </div>
+  </div>
+
+  <!-- 04 Presentar el programa -->
+  <div class="phase" id="program">
+    <div class="phase-header">
+      <div class="phase-num">04</div>
+      <div>
+        <div class="phase-eyebrow">Minutos 22 a 32</div>
+        <h2 class="phase-title">Presenta el Programa</h2>
+        <div class="phase-timing">⏱ 10 minutos</div>
+      </div>
+    </div>
+    <p class="phase-desc">Ahora, y solo ahora, muéstrale Ana Fit VIP. Conecta cada parte directamente con lo que te dijo en las Secciones 02 y 03. No empieces con características. Empieza con sus palabras.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">Entrenamiento de fuerza construido para el estándar de la prueba</div>
+          <div class="step-desc">No entrenamientos genéricos. Entrenamiento construido hacia la prueba física específica que necesita pasar, y estructurado para que siga rindiendo después de entrar, no solo el día de la prueba.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">Nutrición de reinicio metabólico, sin dietas estrictas</div>
+          <div class="step-desc">Construida para bajar de peso mientras mantiene músculo y definición, y construida para subirle la energía, no para agotarla como lo hacen las dietas restrictivas.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">Trabajo de mentalidad e identidad alrededor de la culpa con la comida</div>
+          <div class="step-desc">Trabajo directo sobre el ciclo de culpa que describió, para que la comida deje de ser una fuente de vergüenza y se convierta en algo con lo que tiene una relación normal.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">12 semanas, tres fases, seis sesiones de estrategia 1 a 1</div>
+          <div class="step-desc">Fundación, luego construir, luego integrar. Cada dos semanas se reúnen 1 a 1 para ajustar el plan según su vida real y el calendario del proceso de la policía.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="script">
+      <div class="script-label">Puente hacia la oferta</div>
+      <div class="script-text">"Con base en todo lo que me dijiste, sobre todo lo de la culpa con la comida y querer pasar esta prueba con margen de sobra, esto es exactamente lo que construiría para ti..."</div>
+    </div>
+
+    <div class="callout pink">
+      <span class="callout-icon">📌</span>
+      <span>Detente y confirma después de cada parte. "¿Esto tiene sentido para lo que estás viviendo?" Ella debería estar asintiendo antes de que menciones el precio.</span>
+    </div>
+  </div>
+
+  <!-- 05 Inversión -->
+  <div class="phase" id="investment">
+    <div class="phase-header">
+      <div class="phase-num">05</div>
+      <div>
+        <div class="phase-eyebrow">Minutos 32 a 38</div>
+        <h2 class="phase-title">Presenta la Inversión</h2>
+        <div class="phase-timing">⏱ 5 a 6 minutos</div>
+      </div>
+    </div>
+    <p class="phase-desc">Ancla el valor antes de decir el número. Luego di el número con claridad y deja que haya silencio.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">Ancla primero en el valor completo</div>
+          <div class="step-desc">Repasa lo que costaría todo por separado: entrenamiento personalizado, nutrición a la medida, coaching 1 a 1 cada dos semanas, seguimiento diario, coaching de mentalidad y comunidad. Esto suma alrededor de $21,450 en valor por separado.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-check" onclick="toggleStep(this)"></div>
+        <div class="step-body">
+          <div class="step-label">Presenta el número real y deja de hablar</div>
+          <div class="step-desc">Dilo una vez, con claridad, y luego deja que ella responda. No llenes el silencio.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="script">
+      <div class="script-label">La frase de anclaje</div>
+      <div class="script-text">"Todo lo que te acabo de mostrar normalmente suma como $21,000 en valor por separado. Para el programa VIP de 12 semanas, tu inversión es de $2,000, pagados de una sola vez."</div>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-icon">💡</span>
+      <span>La cifra de $21,450 vive en el documento de oferta y es una herramienta de percepción de valor, no un precio literal que alguien paga. Úsala para anclar, y luego pasa directo al número real. La renovación después de la semana 12 va de $2,000 a $6,000 por otra ronda, vale la pena saberlo pero no es algo para mencionar en esta llamada a menos que ella pregunte qué pasa después.</span>
+    </div>
+  </div>
+
+  <!-- 06 Objeciones -->
+  <div class="phase" id="objections">
+    <div class="phase-header">
+      <div class="phase-num">06</div>
+      <div>
+        <div class="phase-eyebrow">Si Es Necesario</div>
+        <h2 class="phase-title">Manejo de Objeciones</h2>
+        <div class="phase-timing">⏱ Según se necesite</div>
+      </div>
+    </div>
+    <p class="phase-desc">Las objeciones son pedidos de más claridad o confianza, no un no. Muestra curiosidad, luego responde a la preocupación real detrás.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-body">
+          <div class="step-label">"Es mucho dinero."</div>
+          <div class="step-desc">No te disculpes por el precio. Ayúdala a comparar con lo que ya le ha costado quedarse estancada.</div>
+        </div>
+      </div>
+    </div>
+    <div class="script">
+      <div class="script-text">"Te entiendo, $2,000 es una inversión real. ¿Puedo preguntarte? ¿Cuánto has gastado ya tratando de resolver esto sola, dietas, membresías de gimnasio, cosas que no funcionaron? Y si no pasas esta prueba, ¿qué te cuesta eso?"</div>
+    </div>
+
+    <div class="steps" style="margin-top:1.25rem;">
+      <div class="step">
+        <div class="step-body">
+          <div class="step-label">"Necesito pensarlo."</div>
+          <div class="step-desc">Normalmente no necesita tiempo, necesita seguridad sobre algo específico. Encuéntralo.</div>
+        </div>
+      </div>
+    </div>
+    <div class="script">
+      <div class="script-text">"Totalmente válido. ¿Qué específicamente quieres pensar? Vamos a pensarlo juntas ahora mismo, en vez de que te quedes sola con eso."</div>
+    </div>
+
+    <div class="steps" style="margin-top:1.25rem;">
+      <div class="step">
+        <div class="step-body">
+          <div class="step-label">"He probado dietas antes y nunca funcionaron."</div>
+          <div class="step-desc">Dale la razón, luego muestra por qué esto es estructuralmente diferente, no solo otro intento.</div>
+        </div>
+      </div>
+    </div>
+    <div class="script">
+      <div class="script-text">"Tiene todo el sentido, y honestamente, la mayoría de las dietas están hechas para fallar. Quitan cosas y dependen solo de la fuerza de voluntad. Esto está construido para que tu relación con la comida mejore, no que empeore, que es justo lo que le falta a todo lo que has intentado antes."</div>
+    </div>
+
+    <div class="steps" style="margin-top:1.25rem;">
+      <div class="step">
+        <div class="step-body">
+          <div class="step-label">"Me preocupa que el tiempo esté muy justo para la prueba."</div>
+          <div class="step-desc">Usa la urgencia con honestidad. Aquí es donde la estructura 1 a 1 demuestra su valor.</div>
+        </div>
+      </div>
+    </div>
+    <div class="script">
+      <div class="script-text">"Justo por eso no esperaría. Mientras antes empecemos, más espacio tenemos para construir fuerza y condición real en vez de correr en las últimas semanas. Vamos a construir el plan alrededor de la fecha real de tu prueba desde la primera semana."</div>
+    </div>
+  </div>
+
+  <!-- 07 Cierre -->
+  <div class="phase" id="close">
+    <div class="phase-header">
+      <div class="phase-num">07</div>
+      <div>
+        <div class="phase-eyebrow">Minutos Finales</div>
+        <h2 class="phase-title">Cierre y Próximos Pasos</h2>
+        <div class="phase-timing">⏱ 3 a 5 minutos</div>
+      </div>
+    </div>
+    <p class="phase-desc">Pregunta directamente. No termines la llamada con "piénsalo". Si no puede decidir hoy, averigua exactamente qué se lo impide antes de colgar.</p>
+
+    <div class="script">
+      <div class="script-label">Pidiendo la decisión</div>
+      <div class="script-text">"Con base en todo lo que hablamos hoy, ¿sientes que este es el paso correcto para ti?"</div>
+    </div>
+
+    <div class="checklist" style="margin-top:1.25rem;" id="close-list">
+      <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>Si dice que sí: envía el enlace de pago en la misma llamada y quédate hasta que esté listo</span></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>Si dice tal vez: pregunta "¿qué tendría que ser cierto para que esto sea un sí?"</span></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>Si dice que no: pregunta "¿cuál es lo principal que te está deteniendo?" y escucha de verdad la respuesta</span></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>Cuando pague: envía el enlace del Centro de Clientes y dile que la Evaluación Inicial y la Evaluación de Movimiento deben completarse hoy</span></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>Agenda su sesión de estrategia de la Semana 2 antes de colgar, no lo dejes abierto</span></div>
+    </div>
+
+    <div class="callout green">
+      <span class="callout-icon">✅</span>
+      <span><strong>El estándar:</strong> Braysis debe salir de esta llamada sintiendo que por fin alguien entendió exactamente lo que está tratando de lograr, y le dio un plan real para lograrlo. Si sale confundida o insegura, revisa qué sección se apresuró.</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleTheme(){
+  var h=document.documentElement,n=h.getAttribute('data-theme')==='day'?'night':'day';
+  h.setAttribute('data-theme',n);
+  var l=document.getElementById('toggleLabel');if(l)l.textContent=n==='day'?'Día':'Noche';
+  try{localStorage.setItem('af-theme',n);}catch(e){}
+}
+(function(){
+  var t=document.documentElement.getAttribute('data-theme')||'night';
+  var l=document.getElementById('toggleLabel');if(l)l.textContent=t==='day'?'Día':'Noche';
+})();
+
+function toggleCheck(el){
+  el.classList.toggle('checked');
+  var box=el.querySelector('.check-box');
+  box.classList.toggle('checked');
+}
+
+function toggleStep(el){
+  el.classList.toggle('done');
+}
+
+window.addEventListener('scroll',function(){
+  var h=document.documentElement;
+  var pct=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;
+  document.getElementById('progressBar').style.width=pct+'%';
+});
+</script>
+</body>
+</html>
